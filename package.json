@@ -4,6 +4,7 @@
   "version": "0.1.0",
   "description": "Planilha editável e virtualizada para React e TypeScript.",
   "author": "SauloFGF",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/SauloFGF/planilha-react.git"

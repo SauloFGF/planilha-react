@@ -129,3 +129,7 @@ docs/         contrato da API
 - **Um editor só:** o campo de digitação flutua sobre a célula ativa, em vez de haver um `input` por célula.
 - **Tamanhos fixos:** a posição de cada célula é calculada, sem medir o DOM.
 - **Atalhos em uma lista:** para criar ou mudar um, edite `src/planilha/teclado.ts`.
+
+## Licença
+
+[MIT](LICENSE)
